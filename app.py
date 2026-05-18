@@ -33,7 +33,7 @@ def tree_to_dot(node):
 
 
 st.set_page_config(page_title="Compiler Design — Syntax UI", layout="wide")
-st.title("Compiler Design — Basic Streamlit UI")
+st.title("Compiler Design ")
 st.write("A simple interface to run lexical analysis, syntax checks and show parse trees.")
 
 col1, col2 = st.columns([2, 1])
